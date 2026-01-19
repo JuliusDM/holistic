@@ -600,9 +600,9 @@ $page = $_GET['page'] ?? 'home';
         </div>
         <div class="nav-section">
           <div class="nav-section-title">Content</div>
-          <a href="?mode=edit&page=home" class="nav-item <?= ($mode === 'edit' && in_array($page, ['home','coaching','leadership','online','holistic','about','site'])) ? 'active' : '' ?>">
+          <a href="index.php" target="_blank" class="nav-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-            Website Editor
+            Open Visual Editor
           </a>
           <a href="?mode=blog" class="nav-item <?= $mode === 'blog' ? 'active' : '' ?>">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
@@ -635,7 +635,7 @@ $page = $_GET['page'] ?? 'home';
       <div class="topbar">
         <span class="topbar-title">Dashboard</span>
         <div class="topbar-actions">
-          <a href="?mode=edit&page=home" class="btn btn-primary">Edit Website</a>
+          <a href="index.php" target="_blank" class="btn btn-primary">Open Visual Editor</a>
         </div>
       </div>
       <div class="dashboard">
@@ -667,13 +667,13 @@ $page = $_GET['page'] ?? 'home';
               <h3>Quick Actions</h3>
             </div>
             <div class="card-content">
-              <a href="?mode=edit&page=home" class="quick-action">
+              <a href="index.php" target="_blank" class="quick-action">
                 <div class="quick-action-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
-                <span>Edit Home Page</span>
+                <span>Open Visual Editor</span>
               </a>
-              <a href="?mode=edit&page=about" class="quick-action">
+              <a href="about.php" target="_blank" class="quick-action">
                 <div class="quick-action-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-                <span>Edit About Page</span>
+                <span>View About Page</span>
               </a>
               <a href="?mode=edit&page=site" class="quick-action">
                 <div class="quick-action-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>

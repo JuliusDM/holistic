@@ -8,37 +8,72 @@
     },
     "pages": {
         "home": {
-            "hero": {
-                "label": "Holistic Performance",
-                "title": "For Sustainable Leadership & Balanced Growth",
-                "text": "Strengthen leadership, master strategy, and boost performance with expert mentors who guide you to success.",
-                "image": "content/images/christina-deravedisian-7hsno61nwy0-unsplash-1500w.jpg"
-            },
-            "features": {
-                "title": "Transform Your Leadership Journey",
-                "text": "Share your executive goals and let our expert mentors guide you through a personalized development path. We combine professional coaching with holistic wellbeing practices to help you achieve sustainable success in both your career and personal life.",
-                "image": "content/images/leo-manjarrez--vygi0cvz_c-unsplash-1500w.jpg"
-            },
-            "banner": {
-                "label": "Holistic Performance",
-                "title": "Discuss. Learn. Succeed.",
-                "text": "Receive exclusive offers, updates, and insights to accelerate your growth and transformation."
-            },
-            "testimonials": [
+            "sections": [
                 {
-                    "quote": "The coaching sessions transformed my approach to leadership. I've never felt more confident in my decisions.",
-                    "author": "Anders Persson",
-                    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop"
+                    "type": "hero",
+                    "label": "Holistic Performance",
+                    "title": "For Sustainable Leadership & Balanced Growth",
+                    "text": "Strengthen leadership, master strategy, and boost performance with expert mentors who guide you to success.",
+                    "image": "content/images/christina-deravedisian-7hsno61nwy0-unsplash-1500w.jpg",
+                    "link_text": "Get Started",
+                    "link_url": "https://holisticperformance.nu/get-started.php"
                 },
                 {
-                    "quote": "A truly holistic approach that helped me balance my professional ambitions with personal wellbeing.",
-                    "author": "Maria Lindqvist",
-                    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop"
+                    "type": "split",
+                    "label": "Features",
+                    "title": "Transform Your Leadership Journey",
+                    "text": "Share your executive goals and let our expert mentors guide you through a personalized development path. We combine professional coaching with holistic wellbeing practices to help you achieve sustainable success in both your career and personal life.",
+                    "image": "content/images/leo-manjarrez--vygi0cvz_c-unsplash-1500w.jpg",
+                    "link_text": "Start Your Journey",
+                    "link_url": "https://holisticperformance.nu/get-started.php"
                 },
                 {
-                    "quote": "The personalized guidance helped me unlock potential I didn't know I had. Highly recommended!",
-                    "author": "Erik Johansson",
-                    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop"
+                    "type": "grid",
+                    "title": "Our Core Features",
+                    "items": [
+                        {
+                            "title": "Personalized Strategy",
+                            "text": "We tailor every plan to your unique needs and goals."
+                        },
+                        {
+                            "title": "Expert Guidance",
+                            "text": "Benefit from decades of industry experience and leadership."
+                        },
+                        {
+                            "title": "Sustainable Growth",
+                            "text": "Build a foundation that ensures long-term success and balance."
+                        }
+                    ]
+                },
+                {
+                    "type": "banner",
+                    "label": "Holistic Performance",
+                    "title": "Discuss. Learn. Succeed.",
+                    "text": "Receive exclusive offers, updates, and insights to accelerate your growth and transformation.",
+                    "link_text": "Get Started",
+                    "link_url": "https://holisticperformance.nu/get-started.php",
+                    "bg_color": "#2c3e50"
+                },
+                {
+                    "type": "testimonials",
+                    "title": "What Our Clients Say",
+                    "items": [
+                        {
+                            "quote": "The coaching sessions transformed my approach to leadership. I've never felt more confident in my decisions.",
+                            "author": "Anders Persson",
+                            "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop"
+                        },
+                        {
+                            "quote": "A truly holistic approach that helped me balance my professional ambitions with personal wellbeing.",
+                            "author": "Maria Lindqvist",
+                            "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop"
+                        },
+                        {
+                            "quote": "The personalized guidance helped me unlock potential I didn't know I had. Highly recommended!",
+                            "author": "Erik Johansson",
+                            "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop"
+                        }
+                    ]
                 }
             ]
         },
@@ -124,7 +159,7 @@
         "online": {
             "hero": {
                 "label": "Online Development",
-                "title": "Unleash Your Leadership Potential — Anywhere",
+                "title": "Unleash Your Leadership Potential \u2014 Anywhere",
                 "text": "Unlock your leadership potential at your convenience with our online development program. Begin your leadership journey right from your space, on your schedule.",
                 "image": "https://images.unsplash.com/photo-1568721721169-dc9a5b5acf7f?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDF8fGZlZWRiYWNrJTIwdmVydGljYWx8ZW58MHx8fHwxNjg1NTYxMDcyfDA&ixlib=rb-4.0.3&w=1500"
             },
@@ -213,7 +248,7 @@
                 }
             ],
             "team": {
-                "name": "Maria Dedering Börjesson",
+                "name": "Maria Dedering B\u00f6rjesson",
                 "title": "Founder",
                 "bio": "It's all about people, passion and software. More than 20 years experience from the financial services, banking, fintech and IT industry. I have a passion for leading and developing people, finding the drive in every individual.",
                 "image": "content/images/160225-borjesson-023-webb-696x465-1500w.jpg",

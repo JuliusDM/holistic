@@ -10,7 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="main.css" />
+  <?php if(is_admin()): ?><link rel="stylesheet" href="css/editor.css" /><?php endif; ?>
 </head>
 <body>
   <!-- Header -->
@@ -46,15 +48,23 @@
   <!-- Hero Section -->
   <section class="hero-page">
     <?php if (!empty($page['hero']['image'])): ?>
-    <div class="hero-bg" style="background-image: url('<?= img($page['hero']['image']) ?>');"></div>
+    <div class="hero-bg" style="background-image: url('<?= img($page['hero']['image']) ?>');">
+      <?php if(is_admin()): ?>
+      <img src="<?= img($page['hero']['image']) ?>" <?= cms_edit('pages.coaching.hero.image','image') ?> style="opacity:0; position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+      <?php endif; ?>
+    </div>
     <?php else: ?>
-    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1500');"></div>
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1500');">
+      <?php if(is_admin()): ?>
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1500" <?= cms_edit('pages.coaching.hero.image','image') ?> style="opacity:0; position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+      <?php endif; ?>
+    </div>
     <?php endif; ?>
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <span class="hero-label"><?= e($page['hero']['label']) ?></span>
-      <h1><?= e($page['hero']['title']) ?></h1>
-      <p class="hero-text"><?= e($page['hero']['text']) ?></p>
+      <span class="hero-label" <?= cms_edit('pages.coaching.hero.label') ?>><?= e($page['hero']['label']) ?></span>
+      <h1 <?= cms_edit('pages.coaching.hero.title') ?>><?= e($page['hero']['title']) ?></h1>
+      <p class="hero-text" <?= cms_edit('pages.coaching.hero.text') ?>><?= e($page['hero']['text']) ?></p>
       <div class="btn-group" style="justify-content: center;">
         <a href="https://holisticperformance.nu/get-started.php" target="_blank" class="btn btn-white">Get Started</a>
       </div>
@@ -69,15 +79,15 @@
       <div class="split-section <?= $i % 2 !== 0 ? 'reverse' : '' ?>">
         <div class="split-image">
           <?php if (!empty($section['image'])): ?>
-          <img src="<?= img($section['image']) ?>" alt="<?= e($section['title']) ?>" />
+          <img src="<?= img($section['image']) ?>" alt="<?= e($section['title']) ?>" <?= cms_edit("pages.coaching.sections.$i.image",'image') ?> />
           <?php else: ?>
-          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800" alt="<?= e($section['title']) ?>" />
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800" alt="<?= e($section['title']) ?>" <?= cms_edit("pages.coaching.sections.$i.image",'image') ?> />
           <?php endif; ?>
         </div>
         <div class="split-content">
-          <span class="section-label"><?= e($section['label']) ?></span>
-          <h2><?= e($section['title']) ?></h2>
-          <p><?= e($section['text']) ?></p>
+          <span class="section-label" <?= cms_edit("pages.coaching.sections.$i.label") ?>><?= e($section['label']) ?></span>
+          <h2 <?= cms_edit("pages.coaching.sections.$i.title") ?>><?= e($section['title']) ?></h2>
+          <p <?= cms_edit("pages.coaching.sections.$i.text") ?>><?= e($section['text']) ?></p>
           <div class="btn-group">
             <a href="https://holisticperformance.nu/get-started.php" target="_blank" class="btn btn-primary">Get Started</a>
             <a href="about.php" class="btn btn-secondary">Learn More</a>
@@ -93,9 +103,9 @@
   <?php if (!empty($page['banner'])): ?>
   <section class="banner banner-dark">
     <div class="banner-content">
-      <span class="banner-label"><?= e($page['banner']['label']) ?></span>
-      <h2><?= e($page['banner']['title']) ?></h2>
-      <p><?= e($page['banner']['text']) ?></p>
+      <span class="banner-label" <?= cms_edit('pages.coaching.banner.label') ?>><?= e($page['banner']['label']) ?></span>
+      <h2 <?= cms_edit('pages.coaching.banner.title') ?>><?= e($page['banner']['title']) ?></h2>
+      <p <?= cms_edit('pages.coaching.banner.text') ?>><?= e($page['banner']['text']) ?></p>
       <a href="https://holisticperformance.nu/get-started.php" target="_blank" class="btn btn-white">Get Started</a>
     </div>
   </section>
@@ -152,5 +162,6 @@
   </script>
   <script src="https://www.googletagmanager.com/gtag/js?id=G-YJEKXDQEFM" async></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YJEKXDQEFM');</script>
+  <?php if(is_admin()): ?><script src="js/editor.js"></script><?php endif; ?>
 </body>
 </html>

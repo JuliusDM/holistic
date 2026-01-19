@@ -10,7 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="main.css" />
+  <?php if(is_admin()): ?><link rel="stylesheet" href="css/editor.css" /><?php endif; ?>
 </head>
 <body>
   <!-- Header -->
@@ -46,15 +48,23 @@
   <!-- Hero Section -->
   <section class="hero-page">
     <?php if (!empty($page['hero']['image'])): ?>
-    <div class="hero-bg" style="background-image: url('<?= img($page['hero']['image']) ?>');"></div>
+    <div class="hero-bg" style="background-image: url('<?= img($page['hero']['image']) ?>');">
+      <?php if(is_admin()): ?>
+      <img src="<?= img($page['hero']['image']) ?>" <?= cms_edit('pages.about.hero.image','image') ?> style="opacity:0; position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+      <?php endif; ?>
+    </div>
     <?php else: ?>
-    <div class="hero-bg" style="background-image: url('public/elle-hughes-rbcvlhf-6ng-unsplash-500w.jpg');"></div>
+    <div class="hero-bg" style="background-image: url('public/elle-hughes-rbcvlhf-6ng-unsplash-500w.jpg');">
+      <?php if(is_admin()): ?>
+      <img src="public/elle-hughes-rbcvlhf-6ng-unsplash-500w.jpg" <?= cms_edit('pages.about.hero.image','image') ?> style="opacity:0; position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+      <?php endif; ?>
+    </div>
     <?php endif; ?>
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <span class="hero-label"><?= e($page['hero']['label']) ?></span>
-      <h1><?= e($page['hero']['title']) ?></h1>
-      <p class="hero-text"><?= e($page['hero']['text']) ?></p>
+      <span class="hero-label" <?= cms_edit('pages.about.hero.label') ?>><?= e($page['hero']['label']) ?></span>
+      <h1 <?= cms_edit('pages.about.hero.title') ?>><?= e($page['hero']['title']) ?></h1>
+      <p class="hero-text" <?= cms_edit('pages.about.hero.text') ?>><?= e($page['hero']['text']) ?></p>
     </div>
   </section>
 
@@ -81,8 +91,8 @@
               <?php endif; ?>
             </svg>
           </div>
-          <h3><?= e($feature['title']) ?></h3>
-          <p><?= e($feature['text']) ?></p>
+          <h3 <?= cms_edit("pages.about.features.$i.title") ?>><?= e($feature['title']) ?></h3>
+          <p <?= cms_edit("pages.about.features.$i.text") ?>><?= e($feature['text']) ?></p>
         </div>
         <?php endforeach; ?>
       </div>
@@ -104,8 +114,8 @@
         </div>
         <div class="split-content">
           <span class="section-label">Meet Our Founder</span>
-          <h2><?= e($page['team']['name']) ?></h2>
-          <p><?= e($page['team']['bio']) ?></p>
+          <h2 <?= cms_edit('pages.about.team.name') ?>><?= e($page['team']['name']) ?></h2>
+          <p <?= cms_edit('pages.about.team.bio') ?>><?= e($page['team']['bio']) ?></p>
           <?php if (!empty($page['team']['linkedin'])): ?>
           <a href="<?= e($page['team']['linkedin']) ?>" target="_blank" class="btn btn-primary">Connect on LinkedIn</a>
           <?php endif; ?>
@@ -126,8 +136,8 @@
         <?php foreach ($page['process'] as $i => $step): ?>
         <div class="process-step">
           <div class="process-number"><?= $i + 1 ?></div>
-          <h4><?= e($step['step']) ?></h4>
-          <p><?= e($step['text']) ?></p>
+          <h4 <?= cms_edit("pages.about.process.$i.step") ?>><?= e($step['step']) ?></h4>
+          <p <?= cms_edit("pages.about.process.$i.text") ?>><?= e($step['text']) ?></p>
         </div>
         <?php endforeach; ?>
       </div>
@@ -196,5 +206,6 @@
   </script>
   <script src="https://www.googletagmanager.com/gtag/js?id=G-YJEKXDQEFM" async></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YJEKXDQEFM');</script>
+  <?php if(is_admin()): ?><script src="js/editor.js"></script><?php endif; ?>
 </body>
 </html>

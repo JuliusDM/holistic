@@ -1,0 +1,397 @@
+/* Editor UI Styles */
+
+/* Add spacing at top when in admin mode to prevent header overlap */
+body {
+  margin-top: 100px;
+}
+
+[contenteditable="true"] {
+  outline: 2px solid transparent;
+  transition: outline-color 0.2s;
+  cursor: text;
+}
+
+[contenteditable="true"]:hover,
+[contenteditable="true"]:focus {
+  outline-color: #007bff;
+  border-radius: 4px;
+}
+
+[data-cms-type="image"] {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+[data-cms-type="image"]:hover {
+  opacity: 0.8 !important;
+  /* Force opacity change even if inline style is 0 */
+}
+
+/* Floating Save Bar */
+.cms-save-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translate(-50%, 100px);
+  background: white;
+  padding: 12px 24px;
+  border-radius: 50px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 10000;
+  font-family: system-ui, -apple-system, sans-serif;
+  min-width: 600px;
+}
+
+.cms-save-bar.visible {
+  transform: translate(-50%, 0);
+}
+
+.cms-save-bar-left {
+  display: flex;
+  align-items: center;
+}
+
+.cms-save-bar span {
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.cms-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.cms-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.cms-btn-icon {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  color: #333;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.cms-btn-icon:hover:not(:disabled) {
+  background: #e0e0e0;
+}
+
+.cms-btn-icon:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cms-btn-primary {
+  background: #007bff;
+  color: white;
+}
+
+.cms-btn-primary:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.cms-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cms-btn-secondary {
+  background: #eee;
+  color: #333;
+}
+
+.cms-btn-secondary:hover:not(:disabled) {
+  background: #ddd;
+}
+
+.cms-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Dynamic Section Controls */
+.cms-add-section-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s, transform 0.2s;
+  position: relative;
+  z-index: 500;
+  margin: -12px 0;
+  /* Overlap specifically to fit between sections */
+}
+
+.cms-add-section-btn:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+
+
+.cms-add-section-btn::after {
+  content: '+';
+  position: relative;
+  width: 32px;
+  height: 32px;
+  background: #007bff;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.4);
+}
+
+.cms-delete-section-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s;
+  z-index: 900;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  pointer-events: auto;
+}
+
+[data-section-index]:hover>.cms-delete-section-btn {
+  opacity: 1;
+}
+
+/* Section Hover Border */
+[data-section-index] {
+  transition: box-shadow 0.2s;
+}
+
+[data-section-index]:hover {
+  box-shadow: inset 0 0 0 3px #007bff;
+}
+
+/* Color Picker */
+.cms-color-picker {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  z-index: 900;
+  background: white;
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  pointer-events: auto;
+}
+
+[data-section-index]:hover>.cms-color-picker {
+  opacity: 1;
+}
+
+.cms-color-option {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cms-color-option:hover {
+  transform: scale(1.15);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.cms-color-option.active {
+  border-color: #a67c52;
+  border-width: 3px;
+}
+
+
+/* Component Picker Modal */
+.cms-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.cms-modal-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cms-modal {
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  transform: translateY(20px);
+  transition: transform 0.2s;
+}
+
+.cms-modal-overlay.visible .cms-modal {
+  transform: translateY(0);
+}
+
+.cms-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cms-modal-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.cms-modal-close {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.cms-component-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.cms-component-card {
+  border: 2px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.cms-component-card:hover {
+  border-color: #007bff;
+  background: #f8f9fa;
+  transform: translateY(-2px);
+}
+
+.cms-component-icon {
+  width: 100%;
+  height: 100px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cms-component-title {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.cms-component-desc {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Text Color Picker */
+.cms-text-color-picker {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  z-index: 900;
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  white-space: nowrap;
+}
+
+.cms-text-color-picker.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cms-text-color-option {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.2s, border-color 0.2s;
+  flex-shrink: 0;
+}
+
+.cms-text-color-option:hover {
+  transform: scale(1.15);
+  border-color: #007bff;
+}
+
+.cms-text-color-option.active {
+  border-color: #007bff;
+  border-width: 2px;
+}

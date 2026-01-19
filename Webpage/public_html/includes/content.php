@@ -4,6 +4,10 @@
  * Loads content from JSON and provides helper functions
  */
 
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 function loadContent() {
     static $content = null;
     if ($content === null) {
@@ -24,13 +28,13 @@ function getPage($page) {
 function img($path) {
     if (empty($path)) return '';
     if (strpos($path, 'http') === 0) {
-        return htmlspecialchars($path);
+        return htmlspecialchars($path, ENT_QUOTES);
     }
     // Don't prepend content/ if path already starts with content/ or public/
     if (strpos($path, 'content/') === 0 || strpos($path, 'public/') === 0) {
-        return htmlspecialchars($path);
+        return htmlspecialchars($path, ENT_QUOTES);
     }
-    return 'content/' . htmlspecialchars($path);
+    return 'content/' . htmlspecialchars($path, ENT_QUOTES);
 }
 
 function e($text) {
@@ -47,4 +51,13 @@ function getBlog() {
         return strtotime($b['date'] ?? 0) - strtotime($a['date'] ?? 0);
     });
     return $published;
+}
+
+function is_admin() {
+    return isset($_SESSION['logged_in']) && $_SESSION['logged_in'] === true;
+}
+
+function cms_edit($key, $type = 'text') {
+    if (!is_admin()) return '';
+    return 'data-cms-key="' . htmlspecialchars($key, ENT_QUOTES) . '" data-cms-type="' . htmlspecialchars($type, ENT_QUOTES) . '" contenteditable="true" spellcheck="false"';
 }
