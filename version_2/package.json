@@ -1,0 +1,18 @@
+{
+  "name": "site-builder",
+  "version": "1.0.0",
+  "description": "JSON-based site builder with server-side rendering for desktop and mobile",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["site-builder", "cms", "ssr"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "body-parser": "^1.20.2"
+  }
+}

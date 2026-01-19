@@ -1,0 +1,157 @@
+{
+    "meta": {
+        "title": "Holistic Site Builder",
+        "description": "A beautiful, naturally-designed website built with our intuitive site builder",
+        "palette": "earth"
+    },
+    "navbar": {
+        "logo": "Holistic",
+        "links": [
+            {
+                "text": "Home",
+                "href": "#home"
+            },
+            {
+                "text": "Features",
+                "href": "#features"
+            },
+            {
+                "text": "Gallery",
+                "href": "#gallery"
+            },
+            {
+                "text": "Contact",
+                "href": "#contact"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "hero-1",
+            "type": "hero",
+            "content": {
+                "headline": "Build Beautiful Sites Naturally",
+                "subheadline": "Create stunning websites with our holistic, intuitive approach to web design",
+                "cta": {
+                    "text": "Start Building",
+                    "link": "#features"
+                }
+            }
+        },
+        {
+            "id": "features-1",
+            "type": "features",
+            "content": {
+                "title": "Everything You Need",
+                "subtitle": "Powerful features wrapped in simplicity",
+                "items": [
+                    {
+                        "icon": "🌿",
+                        "title": "Natural Design",
+                        "description": "Beautiful, holistic color palettes that feel organic and harmonious"
+                    },
+                    {
+                        "icon": "✨",
+                        "title": "Simple & Intuitive",
+                        "description": "Focus on your content, not styling. We handle the design automatically"
+                    },
+                    {
+                        "icon": "🎨",
+                        "title": "Professional Quality",
+                        "description": "Enterprise-grade designs powered by Tailwind CSS"
+                    },
+                    {
+                        "icon": "📱",
+                        "title": "Fully Responsive",
+                        "description": "Perfect on desktop, tablet, and mobile devices"
+                    },
+                    {
+                        "icon": "⚡",
+                        "title": "Lightning Fast",
+                        "description": "Server-side rendering for instant page loads"
+                    },
+                    {
+                        "icon": "🔧",
+                        "title": "Easy to Edit",
+                        "description": "Visual editor makes changes quick and painless"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "content-1",
+            "type": "content",
+            "content": {
+                "title": "About Our Approach",
+                "body": "<p>We believe web design should be <strong>simple, natural, and beautiful</strong>. That's why we created a site builder that separates content from styling.</p><p>You focus on what you want to say. We handle how it looks.</p><p>Choose from carefully curated color palettes inspired by nature - Earth, Ocean, Sunset, Forest, and Lavender. Each palette creates a cohesive, professional look across your entire site.</p>",
+                "layout": "single-column"
+            }
+        },
+        {
+            "id": "gallery-1",
+            "type": "gallery",
+            "content": {
+                "title": "Inspiration Gallery",
+                "columns": 3,
+                "images": [
+                    {
+                        "url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+                        "alt": "Mountain landscape",
+                        "caption": "Natural beauty"
+                    },
+                    {
+                        "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+                        "alt": "Nature view",
+                        "caption": "Serene landscapes"
+                    },
+                    {
+                        "url": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d",
+                        "alt": "Flower field",
+                        "caption": "Vibrant colors"
+                    },
+                    {
+                        "url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e",
+                        "alt": "Forest path",
+                        "caption": "Peaceful paths"
+                    },
+                    {
+                        "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05",
+                        "alt": "Sunset sky",
+                        "caption": "Golden moments"
+                    },
+                    {
+                        "url": "https://images.unsplash.com/photo-1426604966848-d7adac402bff",
+                        "alt": "Mountain peak",
+                        "caption": "Reach new heights"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cta-1",
+            "type": "cta",
+            "content": {
+                "headline": "Ready to Create Something Beautiful?",
+                "description": "Start building your dream website today with our intuitive site builder",
+                "cta": {
+                    "text": "Get Started Now",
+                    "link": "#contact"
+                }
+            }
+        },
+        {
+            "id": "contact-1",
+            "type": "contact",
+            "content": {
+                "title": "Get in Touch",
+                "subtitle": "We'd love to hear from you",
+                "fields": [
+                    "name",
+                    "email",
+                    "message"
+                ],
+                "submitText": "Send Message"
+            }
+        }
+    ]
+}

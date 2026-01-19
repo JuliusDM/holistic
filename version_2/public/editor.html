@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Builder - Visual Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/editor.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="editor-header">
+    <div class="header-left">
+      <h1 class="logo">🎨 Site Builder</h1>
+      <div class="device-toggle">
+        <button class="device-btn active" data-device="desktop">
+          <span class="icon">🖥️</span>
+          Desktop
+        </button>
+        <button class="device-btn" data-device="mobile">
+          <span class="icon">📱</span>
+          Mobile
+        </button>
+      </div>
+    </div>
+    <div class="header-right">
+      <button class="btn btn-secondary" id="exportBtn">
+        <span class="icon">📥</span>
+        Export
+      </button>
+      <button class="btn btn-primary" id="saveBtn">
+        <span class="icon">💾</span>
+        Save
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Editor -->
+  <div class="editor-container">
+    <!-- Left Panel - JSON Editor -->
+    <div class="editor-panel">
+      <div class="panel-header">
+        <h2>Configuration</h2>
+        <div class="panel-actions">
+          <button class="btn-icon" id="formatBtn" title="Format JSON">
+            <span>✨</span>
+          </button>
+          <button class="btn-icon" id="validateBtn" title="Validate">
+            <span>✓</span>
+          </button>
+        </div>
+      </div>
+      <div class="panel-content">
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="json">JSON Editor</button>
+          <button class="tab-btn" data-tab="sections">Sections</button>
+        </div>
+        
+        <div class="tab-content active" id="jsonTab">
+          <textarea id="jsonEditor" spellcheck="false"></textarea>
+          <div class="editor-status" id="editorStatus"></div>
+        </div>
+        
+        <div class="tab-content" id="sectionsTab">
+          <div class="sections-manager">
+            <div class="sections-header">
+              <h3>Manage Sections</h3>
+              <button class="btn btn-small btn-primary" id="addSectionBtn">
+                <span class="icon">+</span>
+                Add Section
+              </button>
+            </div>
+            <div id="sectionsList" class="sections-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Panel - Live Preview -->
+    <div class="preview-panel">
+      <div class="panel-header">
+        <h2>Live Preview</h2>
+        <button class="btn-icon" id="refreshBtn" title="Refresh Preview">
+          <span>🔄</span>
+        </button>
+      </div>
+      <div class="preview-container">
+        <div class="preview-frame-wrapper">
+          <iframe id="previewFrame" frameborder="0"></iframe>
+        </div>
+        <div class="preview-loading" id="previewLoading">
+          <div class="spinner"></div>
+          <p>Generating preview...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Section Modal -->
+  <div class="modal" id="addSectionModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Add New Section</h2>
+        <button class="modal-close" id="closeModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="section-types-grid" id="sectionTypesGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/editor.js"></script>
+</body>
+</html>
