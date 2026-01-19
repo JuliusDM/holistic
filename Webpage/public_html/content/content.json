@@ -1,0 +1,252 @@
+{
+    "site": {
+        "name": "Holistic Performance",
+        "tagline": "For Sustainable Leadership & Balanced Growth",
+        "phone": "+46 733 602838",
+        "email": "info@holisticperformance.nu",
+        "logo": "https://i.ibb.co/SmtMr8t/fotor-2023-3-26-19-44-22.png"
+    },
+    "pages": {
+        "home": {
+            "hero": {
+                "label": "Holistic Performance",
+                "title": "For Sustainable Leadership & Balanced Growth",
+                "text": "Strengthen leadership, master strategy, and boost performance with expert mentors who guide you to success.",
+                "image": "content/images/christina-deravedisian-7hsno61nwy0-unsplash-1500w.jpg"
+            },
+            "features": {
+                "title": "Transform Your Leadership Journey",
+                "text": "Share your executive goals and let our expert mentors guide you through a personalized development path. We combine professional coaching with holistic wellbeing practices to help you achieve sustainable success in both your career and personal life.",
+                "image": "content/images/leo-manjarrez--vygi0cvz_c-unsplash-1500w.jpg"
+            },
+            "banner": {
+                "label": "Holistic Performance",
+                "title": "Discuss. Learn. Succeed.",
+                "text": "Receive exclusive offers, updates, and insights to accelerate your growth and transformation."
+            },
+            "testimonials": [
+                {
+                    "quote": "The coaching sessions transformed my approach to leadership. I've never felt more confident in my decisions.",
+                    "author": "Anders Persson",
+                    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop"
+                },
+                {
+                    "quote": "A truly holistic approach that helped me balance my professional ambitions with personal wellbeing.",
+                    "author": "Maria Lindqvist",
+                    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop"
+                },
+                {
+                    "quote": "The personalized guidance helped me unlock potential I didn't know I had. Highly recommended!",
+                    "author": "Erik Johansson",
+                    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop"
+                }
+            ]
+        },
+        "coaching": {
+            "hero": {
+                "label": "Coaching",
+                "title": "Unlock Your True Leadership Potential",
+                "text": "Our coaching services are designed to bring out the leader in you. With personalized sessions and expert guidance, we help you navigate the complexities of leadership and life.",
+                "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1500"
+            },
+            "sections": [
+                {
+                    "label": "Personal Growth",
+                    "title": "Discover Your Authentic Leadership Style",
+                    "text": "Every leader is unique. Our coaching helps you uncover your authentic leadership style, building on your strengths while addressing areas for growth. Through reflective practices and targeted exercises, you'll develop a leadership approach that feels natural and effective.",
+                    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800"
+                },
+                {
+                    "label": "Strategic Thinking",
+                    "title": "Master the Art of Strategic Decision Making",
+                    "text": "Great leaders make informed decisions even in uncertainty. Learn frameworks and mental models that help you analyze complex situations, weigh options effectively, and make decisions that align with your values and goals.",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800"
+                }
+            ],
+            "banner": {
+                "label": "Transform Today",
+                "title": "Ready to Begin Your Coaching Journey?",
+                "text": "Take the first step towards becoming the leader you're meant to be."
+            }
+        },
+        "leadership": {
+            "hero": {
+                "label": "Leadership Development",
+                "title": "The Power of Leadership",
+                "text": "Exceptional leadership is the key to creating successful teams and achieving outstanding results. Discover the transformative power of effective leadership.",
+                "image": "https://images.unsplash.com/photo-1515191107209-c28698631303?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDF8fGNvbmZpZGVudHxlbnwwfHx8fDE2ODQ3Nzc4NTN8MA&ixlib=rb-4.0.3&w=1500"
+            },
+            "sections": [
+                {
+                    "label": "Communication",
+                    "title": "Master the Art of Effective Communication",
+                    "text": "Exceptional leaders are master communicators. Discover how to effectively share your ideas to influence and inspire your team and stakeholders.",
+                    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800"
+                },
+                {
+                    "label": "Team Building",
+                    "title": "Inspire Teams to Reach Their Full Potential",
+                    "text": "Great leaders inspire their teams, fostering a culture of motivation and engagement. Learn the art of leadership that fuels innovation and drives your team towards success.",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800"
+                },
+                {
+                    "label": "Decision Making",
+                    "title": "Navigate with Confidence through Complex Decisions",
+                    "text": "Effective leadership involves making tough decisions in uncertain and high-stakes situations. Our coaching program will provide you with the strategies and frameworks to analyze, decide, and act confidently.",
+                    "image": "https://images.unsplash.com/photo-1515191107209-c28698631303?w=800"
+                },
+                {
+                    "label": "Emotional Intelligence",
+                    "title": "Harness the Power of Emotional Intelligence",
+                    "text": "Emotionally intelligent leaders build strong relationships and foster trust. Discover how to leverage emotional intelligence to connect with your team on a deeper level.",
+                    "image": "https://images.unsplash.com/photo-1578357078586-491adf1aa5ba?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDIzfHxob2xkaW5nJTIwaGFuZHN8ZW58MHx8fHwxNjg0Nzc4MTc2fDA&ixlib=rb-4.0.3&h=1500"
+                }
+            ],
+            "features": [
+                {
+                    "title": "Self-Discovery",
+                    "text": "Leadership coaching provides a mirror to your leadership style, helping you understand your strengths, weaknesses, and areas for improvement."
+                },
+                {
+                    "title": "Skill Development",
+                    "text": "From strategic thinking to effective communication, leadership coaching equips you with the critical skills to lead with confidence and competence."
+                },
+                {
+                    "title": "Career Growth",
+                    "text": "Effective leaders are in high demand. Leadership coaching can accelerate your career growth and open new opportunities."
+                },
+                {
+                    "title": "Work-Life Balance",
+                    "text": "Leadership coaching helps you establish boundaries and practices that promote a healthy work-life balance."
+                }
+            ]
+        },
+        "online": {
+            "hero": {
+                "label": "Online Development",
+                "title": "Unleash Your Leadership Potential — Anywhere",
+                "text": "Unlock your leadership potential at your convenience with our online development program. Begin your leadership journey right from your space, on your schedule.",
+                "image": "https://images.unsplash.com/photo-1568721721169-dc9a5b5acf7f?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDF8fGZlZWRiYWNrJTIwdmVydGljYWx8ZW58MHx8fHwxNjg1NTYxMDcyfDA&ixlib=rb-4.0.3&w=1500"
+            },
+            "sections": [
+                {
+                    "label": "Flexible Learning",
+                    "title": "Tailor Your Learning Experience To Your Schedule",
+                    "text": "Balancing professional responsibilities and personal life can be challenging. Our online development program is designed with flexibility in mind, allowing you to learn when it suits you best.",
+                    "image": "https://images.unsplash.com/photo-1581812426592-49ab7fc057d0?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDk0fHxzdXBwb3J0fGVufDB8fHx8MTY4NTU2MTIzN3ww&ixlib=rb-4.0.3&h=1500"
+                },
+                {
+                    "label": "Personal Touch",
+                    "title": "Benefit from Personalized Feedback and Support",
+                    "text": "Our online development program doesn't compromise on the personal touch. Engage in one-on-one coaching sessions through video calls and receive personalized feedback on your progress.",
+                    "image": "https://images.unsplash.com/photo-1581812426592-49ab7fc057d0?w=800"
+                },
+                {
+                    "label": "Global Network",
+                    "title": "Join a Global Community of Learners",
+                    "text": "Connect with like-minded professionals from around the world. Share experiences, learn from diverse perspectives, and build a network that transcends geographical boundaries.",
+                    "image": "https://images.unsplash.com/photo-1568721721169-dc9a5b5acf7f?w=800"
+                }
+            ],
+            "banner": {
+                "label": "Interactive Learning",
+                "title": "Engage with Rich, Interactive Learning Materials",
+                "text": "Online learning is far from being a passive experience. You get live coaching ensuring that you not only acquire new knowledge, but also understand how to apply it in real-life situations."
+            }
+        },
+        "holistic": {
+            "hero": {
+                "label": "Holistic Living",
+                "title": "Experience Holistic Health",
+                "text": "Embrace an integrative approach to wellness that harmonizes mind, body, and spirit. Our Holistic Performance program prioritizes your overall wellbeing.",
+                "image": "https://images.unsplash.com/photo-1542282910-7337bcfea235?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDE3fHxoZWFsdGh5JTIwZm9vZCUyMHB1cnBsZXxlbnwwfHx8fDE2ODU0NjQzNDh8MA&ixlib=rb-4.0.3&h=1500"
+            },
+            "sections": [
+                {
+                    "label": "Nutrition",
+                    "title": "Discover the Power of Mindful Eating",
+                    "text": "Learn how to nourish your body with wholesome foods, improving energy, focus, and overall health. Our program guides you through the principles of mindful eating for sustainable health benefits.",
+                    "image": "https://images.unsplash.com/photo-1499638309848-e9968540da83?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDIwMHx8aGVhbHRoeSUyMGZvb2QlMjBwdXJwbGV8ZW58MHx8fHwxNjg1NDY0NDM0fDA&ixlib=rb-4.0.3&w=1500"
+                },
+                {
+                    "label": "Mental Wellness",
+                    "title": "Boost Your Mental Health",
+                    "text": "Incorporate mindfulness and stress management practices into your daily routine. Our program supports mental wellbeing, fostering resilience, positivity, and mental clarity.",
+                    "image": "https://images.unsplash.com/photo-1560233026-ad254fa8da38?ixid=M3w5MTMyMXwwfDF8c2VhcmNofDMyfHxoZWFsdGglMjBwdXJwbGV8ZW58MHx8fHwxNjg1NDY0NTMyfDA&ixlib=rb-4.0.3&w=1500"
+                },
+                {
+                    "label": "Personal Guidance",
+                    "title": "Benefit from Holistic Coaching",
+                    "text": "Our coaches are dedicated to guiding you towards a balanced, fulfilling lifestyle. With a personal, comprehensive approach, we provide the tools and support you need.",
+                    "image": "https://images.unsplash.com/photo-1542282910-7337bcfea235?w=800"
+                }
+            ],
+            "banner": {
+                "label": "Physical Wellness",
+                "title": "Cultivate Physical Health and Vitality",
+                "text": "Get active with a customized fitness plan designed to enhance your strength, flexibility, and endurance."
+            }
+        },
+        "about": {
+            "hero": {
+                "label": "About Us",
+                "title": "Our Unique Methods",
+                "text": "We combine decades of experience with innovative approaches to deliver personalized leadership coaching that transforms careers and lives.",
+                "image": "content/images/elle-hughes-rbcvlhf-6ng-unsplash-500w.jpg"
+            },
+            "features": [
+                {
+                    "title": "Personalized Tutoring",
+                    "text": "We care about the customer and connect with them. Our tutoring is customized and made to fit your specific needs."
+                },
+                {
+                    "title": "Experienced Teaching",
+                    "text": "Our teachings come from decades of personal experience. Get real-world lessons and avoid wasting your educational time."
+                },
+                {
+                    "title": "Implementation Guidance",
+                    "text": "Implement learnings to leverage your leadership. Get guidance on actual usage and implementation."
+                },
+                {
+                    "title": "Fast-Paced Environment",
+                    "text": "Faster and more focused, that's the mentality you need to thrive in the modern world."
+                }
+            ],
+            "team": {
+                "name": "Maria Dedering Börjesson",
+                "title": "Founder",
+                "bio": "It's all about people, passion and software. More than 20 years experience from the financial services, banking, fintech and IT industry. I have a passion for leading and developing people, finding the drive in every individual.",
+                "image": "content/images/160225-borjesson-023-webb-696x465-1500w.jpg",
+                "linkedin": "https://www.linkedin.com/in/maria-b%C3%B6rjesson-6569202/"
+            },
+            "process": [
+                {
+                    "step": "Ideate",
+                    "text": "Define your goals and vision for growth"
+                },
+                {
+                    "step": "Plan",
+                    "text": "Create a customized development roadmap"
+                },
+                {
+                    "step": "Execute",
+                    "text": "Implement strategies with expert guidance"
+                },
+                {
+                    "step": "Succeed",
+                    "text": "Achieve lasting transformation and results"
+                }
+            ]
+        }
+    },
+    "blog": [
+        {
+            "title": "Welcome to Our Blog",
+            "date": "2024-12-01",
+            "excerpt": "Stay tuned for insights on leadership, personal development, and holistic living.",
+            "content": "Welcome to the Holistic Performance blog! Here we share insights, tips, and stories about leadership development, personal growth, and living a balanced life.\n\nOur team of experienced coaches brings decades of real-world experience to help you navigate your professional and personal journey.\n\nCheck back regularly for new posts on:\n- Leadership strategies and techniques\n- Work-life balance tips\n- Mindfulness and wellbeing practices\n- Success stories from our community",
+            "image": "",
+            "published": true
+        }
+    ]
+}
